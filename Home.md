@@ -40,13 +40,6 @@ There's a gap between C20 and C38.
 ## Local Twitter accounts
 
 
-## Politics
-
-MP:
-
-Councillors:
-
-
 ## Air pollution 
 
 [ULEZ expansion proposal](https://tfl.gov.uk/modes/driving/ultra-low-emission-zone/ulez-expansion)
